@@ -1,0 +1,6 @@
+[
+    {"id": 1, "text": "Git komutlarını öğren", "done": true},
+    {"id": 2, "text": "İlk commit'i at", "done": true},
+    {"id": 3, "text": "Branch oluştur", "done": false},
+    {"id": 4, "text": "Pull request aç", "done": false}
+]

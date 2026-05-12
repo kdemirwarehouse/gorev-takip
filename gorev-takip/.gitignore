@@ -1,0 +1,19 @@
+# OS dosyaları
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (gelecekteki kullanım için)
+node_modules/
+
+# Loglar
+*.log
