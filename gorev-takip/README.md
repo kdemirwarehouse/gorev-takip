@@ -28,3 +28,4 @@ gorev-takip/
 ## Lisans
 
 MIT
+küçük degisiklik
