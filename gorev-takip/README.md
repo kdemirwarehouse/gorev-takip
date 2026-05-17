@@ -25,6 +25,16 @@ gorev-takip/
 └── README.md     # Bu dosya
 ```
 
+## Kullanılan Teknolojiler
+
+- HTML
+- CSS
+- JavaScript
+- LocalStorage
+
+## Uygulama Özellikleri Detayı
+
+Bu uygulamada kullanıcılar görev ekleyebilir, görevleri tamamlandı olarak işaretleyebilir ve istedikleri görevleri silebilir. Eklenen görevler LocalStorage kullanılarak tarayıcıda saklanır, bu sayede sayfa yenilense bile görevler kaybolmaz.
 ## Lisans
 
 MIT
